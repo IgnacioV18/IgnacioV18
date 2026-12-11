@@ -35,12 +35,12 @@
 
 ### Frameworks y desarrollo
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,springboot" />
+  <img src="https://skillicons.dev/icons?i=flutter,spring" />
 </p>
 
 ### Bases de datos y herramientas
 <p>
-  <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,vscode,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,postman,vscode,androidstudio" />
 </p>
 
 ## 📊 GitHub Stats
