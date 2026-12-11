@@ -30,34 +30,18 @@
 
 ### Lenguajes de programación
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dart,java,js,python" />
+  <img src="https://skillicons.dev/icons?i=dart,java,js,python" />
 </p>
 
 ### Frameworks y desarrollo
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dotnet" />
+  <img src="https://skillicons.dev/icons?i=flutter,springboot" />
 </p>
 
 ### Bases de datos y herramientas
 <p>
-  <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,vscode,visualstudio,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,vscode,androidstudio" />
 </p>
-
-## 📚 Actualmente aprendiendo
-
-- Desarrollo Backend con C# y .NET.
-- Diseño e implementación de APIs REST.
-- Arquitectura limpia (Clean Architecture).
-- Buenas prácticas de desarrollo de software.
-
-## 🚀 Proyectos destacados
-
-🔹 **Binglish Center**
-Aplicación móvil gamificada para el aprendizaje del inglés,
-desarrollada con Flutter y Firebase.
-
-🔹 **Proyectos Backend**
-Desarrollo de servicios y APIs utilizando C#, .NET y PostgreSQL.
 
 ## 📊 GitHub Stats
 
